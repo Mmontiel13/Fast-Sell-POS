@@ -2,9 +2,9 @@
 
 > Punto de venta de escritorio, gratuito y de código abierto, para pequeños negocios.
 
-[![Descargas](https://img.shields.io/github/downloads/TU_USUARIO/TU_REPO/total?label=descargas)](https://github.com/Mmontiel13/Fast-Sell-POS.git/releases/latest)
-[![Última versión](https://img.shields.io/github/v/release/TU_USUARIO/TU_REPO?label=versi%C3%B3n)](https://github.com/Mmontiel13/Fast-Sell-POS.git/releases/latest)
-[![Licencia](https://img.shields.io/github/license/Mmontiel13/Fast-Sell-POS.git)](LICENSE)
+[![Descargas](https://img.shields.io/github/downloads/TU_USUARIO/TU_REPO/total?label=descargas)](https://github.com/Mmontiel13/Fast-Sell-POS/releases/latest)
+[![Última versión](https://img.shields.io/github/v/release/TU_USUARIO/TU_REPO?label=versi%C3%B3n)](https://github.com/Mmontiel13/Fast-Sell-POS/releases/latest)
+[![Licencia](https://img.shields.io/github/license/Mmontiel13/Fast-Sell-POS)](LICENSE)
 
 Fast Sale POS es una aplicación de punto de venta pensada para tiendas de
 ropa, cafeterías, farmacias y negocios similares que necesitan llevar

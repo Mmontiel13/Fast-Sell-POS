@@ -1,0 +1,3 @@
+PyQt5>=5.15,<6
+PyQtChart>=5.15,<6
+reportlab>=4.0

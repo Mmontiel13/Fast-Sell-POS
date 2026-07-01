@@ -1,0 +1,22 @@
+**/__pycache__
+*.pyc
+*.db
+*.db-shm
+*.db-wal
+
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# Build / empaquetado
+build/
+dist/
+*.spec.bak
+installer/Output/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

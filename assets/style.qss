@@ -1,0 +1,362 @@
+/* ================================================================
+   Fast Sale POS — Hoja de Estilos Global
+   Paleta:
+     Deep Navy:  #1B263B
+     Slate Gray: #415A77
+     Success:    #27AE60
+     Warning:    #E67E22
+     Danger:     #E74C3C
+     Background: #F4F6F9
+     Light BG:   #F5F7FA
+     Border:     #E0E4E8
+================================================================ */
+
+/* ── Base ─────────────────────────────────────────────────────── */
+QMainWindow {
+    background-color: #F4F6F9;
+}
+
+QWidget {
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+    font-size: 14px;
+    color: #1B263B;
+}
+
+QWidget#LoginContainer {
+    background-color: white;
+}
+
+/* ── Inputs ────────────────────────────────────────────────────── */
+QLineEdit {
+    border: 1px solid #DCDFE6;
+    border-radius: 12px;
+    padding: 10px;
+    background-color: #F4F7F9;
+}
+
+QLineEdit:focus {
+    border: 2px solid #1B263B;
+}
+
+QLineEdit#SearchBar {
+    border: 1px solid #DCDFE6;
+    border-radius: 12px;
+    padding: 9px 9px 9px 36px;
+    background-color: #FFFFFF;
+    font-size: 13px;
+}
+
+QLineEdit#SearchBar:focus {
+    border: 2px solid #1B263B;
+}
+
+QComboBox {
+    border: 1px solid #DCDFE6;
+    border-radius: 12px;
+    padding: 8px;
+    background-color: #FFFFFF;
+}
+
+QDoubleSpinBox, QSpinBox {
+    border: 1px solid #DCDFE6;
+    border-radius: 8px;
+    padding: 6px 8px;
+    background-color: #FFFFFF;
+}
+
+/* ── Buttons ───────────────────────────────────────────────────── */
+QPushButton {
+    background-color: #1B263B;
+    color: #FFFFFF;
+    border-radius: 12px;
+    padding: 10px 15px;
+    font-weight: bold;
+    border: none;
+}
+
+QPushButton:hover {
+    background-color: #2D3E5E;
+    color: #FFFFFF;
+}
+
+QPushButton:pressed {
+    background-color: #121A28;
+    color: #FFFFFF;
+}
+
+QPushButton#BtnPrimary {
+    background-color: #1B263B;
+    color: #FFFFFF;
+    border-radius: 12px;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+QPushButton#BtnPrimary:hover {
+    background-color: #415A77;
+}
+
+QPushButton#BtnPrimary:pressed {
+    background-color: #0D1B2A;
+}
+
+/* Modal buttons — usar objectName="ModalBtnPrimary" / "ModalBtnSecondary" */
+QPushButton#ModalBtnPrimary {
+    background: #1B263B;
+    color: #FFFFFF;
+    border-radius: 8px;
+    padding: 9px 20px;
+    border: none;
+    font-weight: bold;
+}
+
+QPushButton#ModalBtnPrimary:hover {
+    background-color: #415A77;
+}
+
+QPushButton#ModalBtnPrimary:pressed {
+    background-color: #0D1B2A;
+}
+
+QPushButton#ModalBtnPrimary:disabled {
+    background-color: #95A5A6;
+}
+
+QPushButton#ModalBtnSecondary {
+    background: #F5F7FA;
+    color: #1B263B;
+    border-radius: 8px;
+    padding: 9px 20px;
+    border: 1px solid #DCDFE6;
+    font-weight: bold;
+}
+
+QPushButton#ModalBtnSecondary:hover {
+    background-color: #415A77;
+    color: #FFFFFF;
+}
+
+/* Botón de peligro — usar objectName="BtnDanger" */
+QPushButton#BtnDanger {
+    background-color: #FDEDEC;
+    color: #E74C3C;
+    border-radius: 8px;
+    padding: 6px 14px;
+    font-weight: bold;
+    border: 1px solid #E74C3C;
+}
+
+QPushButton#BtnDanger:hover {
+    background-color: #E74C3C;
+    color: white;
+    border: none;
+}
+
+/* Botón de acción secundaria — usar objectName="BtnAccent" */
+QPushButton#BtnAccent {
+    background-color: #415A77;
+    color: white;
+    border-radius: 8px;
+    padding: 6px 14px;
+    font-weight: bold;
+    border: none;
+}
+
+QPushButton#BtnAccent:hover {
+    background-color: #1B263B;
+}
+
+QPushButton#BtnAccent:disabled {
+    background-color: #BDC3C7;
+    border: none;
+    color: white;
+}
+
+/* ── Sidebar ────────────────────────────────────────────────────── */
+QFrame#SidebarFrame {
+    background-color: #1B263B;
+    min-width: 200px;
+    max-width: 200px;
+}
+
+QPushButton#SideButton {
+    text-align: left;
+    padding: 15px;
+    background-color: transparent;
+    border-radius: 0px;
+    color: #94A3B8;
+    font-weight: normal;
+    border-left: 4px solid transparent;
+}
+
+QPushButton#SideButton:hover {
+    background-color: #2D3E5E;
+    color: #FFFFFF;
+}
+
+QPushButton#SideButton[active="true"] {
+    background-color: #415A77;
+    color: #FFFFFF;
+    border-left: 4px solid #5efc82;
+}
+
+/* ── Cards / Panels ─────────────────────────────────────────────── */
+QFrame#CardFrame {
+    background-color: #FFFFFF;
+    border-radius: 12px;
+    border: 1px solid #E0E4E8;
+}
+
+/* Tarjeta blanca sin borde — usar objectName="Card" */
+QFrame#Card {
+    background-color: #FFFFFF;
+    border-radius: 12px;
+}
+
+/* Panel de detalles lateral */
+QFrame#DetailPanel {
+    background-color: #FFFFFF;
+    border-radius: 12px;
+    border: 1px solid #E0E4E8;
+}
+
+/* ── Product cards (Inventory list) ─────────────────────────────── */
+QFrame#ProductCard {
+    background-color: white;
+    border-radius: 8px;
+    border: 1px solid #E0E4E8;
+    margin-bottom: 5px;
+}
+
+QFrame#ProductCard:hover {
+    background-color: #F8F9FA;
+    border: 1px solid #1B263B;
+}
+
+/* ── Tables ─────────────────────────────────────────────────────── */
+QTableWidget#AppTable {
+    border: none;
+    border-radius: 8px;
+    background-color: #FFFFFF;
+    alternate-background-color: #F9FAFB;
+    gridline-color: #F0F0F0;
+    selection-background-color: #1B263B;
+    selection-color: white;
+}
+
+QTableWidget#AppTable::item {
+    padding: 10px;
+    border-bottom: 1px solid #F0F0F0;
+}
+
+QTableWidget#AppTable::item:selected, QTableWidget#AppTable::item:selected:active {
+    background-color: #1B263B;
+    color: white;
+}
+
+QTableWidget#AppTable QHeaderView::section {
+    background-color: #F5F7FA;
+    padding: 10px;
+    border: none;
+    font-weight: bold;
+    color: #415A77;
+}
+
+/* ── Labels semánticos ───────────────────────────────────────────── */
+/* Título de página */
+QLabel#PageTitle {
+    font-size: 26px;
+    font-weight: bold;
+    color: #1B263B;
+}
+
+/* Título de sección */
+QLabel#SectionTitle {
+    font-size: 16px;
+    font-weight: bold;
+    color: #1B263B;
+}
+
+/* Subtítulo / metadata */
+QLabel#MetaLabel {
+    font-size: 12px;
+    color: #7F8C8D;
+}
+
+/* Valor destacado */
+QLabel#ValueLabel {
+    font-size: 28px;
+    font-weight: bold;
+    color: #1B263B;
+}
+
+/* ── Badges de estado ────────────────────────────────────────────── */
+QLabel#BadgeSuccess {
+    background-color: #27AE60;
+    color: white;
+    border-radius: 10px;
+    padding: 2px 10px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+QLabel#BadgeWarning {
+    background-color: #E67E22;
+    color: white;
+    border-radius: 10px;
+    padding: 2px 10px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+QLabel#BadgeDanger {
+    background-color: #E74C3C;
+    color: white;
+    border-radius: 10px;
+    padding: 2px 10px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+QLabel#BadgeNeutral {
+    background-color: #BDC3C7;
+    color: white;
+    border-radius: 10px;
+    padding: 2px 10px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+/* ── Dialogs / Modals ────────────────────────────────────────────── */
+QDialog {
+    background-color: #FFFFFF;
+}
+
+QFrame#ModalHeader {
+    background-color: #1B263B;
+    border-radius: 10px;
+}
+
+/* ── Misc ─────────────────────────────────────────────────────────── */
+QScrollArea {
+    border: none;
+    background: transparent;
+}
+
+QSplitter::handle {
+    background: #E0E4E8;
+}
+
+QProgressBar {
+    border: none;
+    border-radius: 6px;
+    background: #EAECEE;
+    height: 16px;
+    text-align: center;
+    font-size: 11px;
+}
+
+QProgressBar::chunk {
+    border-radius: 6px;
+    background: #415A77;
+}
